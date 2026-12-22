@@ -8,7 +8,7 @@ The project backend is generated with [Django](https://github.com/django/django)
 ## 1- Virtual Environment Configuration
 
 a- Create a virtual environment using the following:
-
+      
       python3 -m venv <name_of_virtualenv>
 
 b- Activate the virtual environment by running the command below:
@@ -51,7 +51,7 @@ The app will automatically reload if you change any of the source files.
 To generate a new component:
 
      ng generate component component-name
-You can also use:
+You can also use: 
 
      ng generate directive|pipe|service|class|guard|interface|enum|module
 
